@@ -1,0 +1,6 @@
+2025/08/27-06:53:42.270 42a6d Reusing MANIFEST /home/smartonline-livechatapi/htdocs/livechatapi.smartonline.id/tokens/session-default/Default/Local Storage/leveldb/MANIFEST-000001
+2025/08/27-06:53:42.280 42a6d Recovering log #4
+2025/08/27-06:53:42.281 42a6d Reusing old log /home/smartonline-livechatapi/htdocs/livechatapi.smartonline.id/tokens/session-default/Default/Local Storage/leveldb/000004.log 
+2025/08/27-08:33:54.174 42a6f Level-0 table #8: started
+2025/08/27-08:33:54.176 42a6f Level-0 table #8: 18073 bytes OK
+2025/08/27-08:33:54.179 42a6f Delete type=0 #4

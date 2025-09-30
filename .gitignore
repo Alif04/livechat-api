@@ -1,0 +1,33 @@
+# ===========================
+# Custom .gitignore
+# ===========================
+
+# Abaikan folder uploads (file gambar besar, media, dll)
+uploads/
+
+# Abaikan semua file gambar besar
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# Abaikan file installer / package
+*.deb
+*.tar
+*.gz
+*.zip
+
+# Abaikan file log
+*.log
+
+# Abaikan sistem / temporary
+.DS_Store
+*.swp
+*.swo
+*.tmp
+
+# Abaikan node_modules (kalau project pakai Node.js)
+node_modules/
+
+# Abaikan vendor (kalau project pakai PHP composer)
+vendor/
